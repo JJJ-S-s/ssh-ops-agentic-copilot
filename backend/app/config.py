@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     ]
 
     # LLM 配置：兼容 OpenAI 协议的服务
-    llm_api_key: str = "sk-a33ff74610a544e4b44fa4b08104ef57"
+    llm_api_key: str = "啦啦啦啦啦，喜之郎多点关心多点爱（填自己的）"
     llm_base_url: str = "https://api.deepseek.com/v1"
     llm_model: str = "deepseek-chat"
     llm_temperature: float = 0.1
